@@ -60,6 +60,13 @@ export const allDatabaseAdapters = {
     disableIndexHints: false,
     useAlternativeDropDatabase: false,
   })`,
+  // jellologic/pgforge#918/#938 — the pgforge-backed adapter, same postgres service as db-postgres.
+  pgforge: `
+  import { payloadPgforgeAdapter } from '@jellologic/payload-db-pgforge'
+
+  export const databaseAdapter = payloadPgforgeAdapter({
+    connectionString: process.env.POSTGRES_URL || process.env.DATABASE_URL || '${defaultPostgresUrl}',
+  })`,
   postgres: `
   import { postgresAdapter } from '@payloadcms/db-postgres'
 

@@ -178,6 +178,8 @@
   "devDependencies": {
     "@ai-sdk/openai": "3.0.30",
     "@axe-core/playwright": "4.11.0",
+    "@jellologic/payload-db-pgforge": "file:../payload-db-pgforge",
+    "@jellologic/pgforge": "file:../pgforge",
     "@libsql/client": "0.14.0",
     "@next/bundle-analyzer": "16.2.3",
     "@payloadcms/db-postgres": "workspace:*",
